@@ -265,7 +265,7 @@ async def startup(app):
     loop = asyncio.get_running_loop()
     app.bot_data["client"] = AsyncOpenAI(api_key=os.environ["DEEPSEEK_API_KEY"],
                                        base_url="https://api.deepseek.com", timeout=35, max_retries=1)
-    app.bot_data["model"] = "deepseek-chat"
+    app.bot_data["model"] = "deepseek-flash"
     scheduler = BackgroundScheduler(timezone=TZ)
     app.bot_data["scheduler"] = scheduler
 
